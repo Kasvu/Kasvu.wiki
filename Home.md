@@ -1,5 +1,5 @@
-# Kasvu Wiki
-**Welcome to wiki of Kasvu related projects!**
+# 🌱 Kasvu Wiki
+**Welcome to wiki of Kasvu projects!**
 
 Kasvu is code name for demo application, that will be released next year.  
 It's all about to ease the workflow at vocational school institutions.  
