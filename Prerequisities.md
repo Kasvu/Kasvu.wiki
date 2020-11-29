@@ -14,8 +14,11 @@ Any modern browser, for example:
 ``Chromium based web browser (Chrome, Edge Chromium)``.   
 ``Mozilla Firefox / Developers edition``.  
 
-## Frontend dependencies  
-At the time of writing we had following dependencies for ``Frontend``, they will be installed when you run ``npm install``.  
+## Dependencies Frontend/Backend
+At the time of writing we had the following dependencies for ``Frontend`` and ``Backend``, they will be installed when you run ``npm install``.  
+The list might change as we progress with this project and some of them might get removed or new dependencies might get added. It's good to try ``npm install`` right after you have pulled the project's latest version.
+
+### Frontend dependencies  
 ```    "@material-ui/core": "^4.11.0",
     "@material-ui/icons": "^4.9.1",
     "@material-ui/lab": "^4.0.0-alpha.56",
@@ -30,8 +33,7 @@ At the time of writing we had following dependencies for ``Frontend``, they will
     "react-scripts": "3.4.4"
 ```
 
-## Backend dependencies
-At the time of writing, we had following dependencies for ``Backend``and they will be installed locally when you run ``npm install``command..
+### Backend dependencies
 ```
     "bcrypt": "^4.0.1",
     "body-parser": "^1.19.0",
