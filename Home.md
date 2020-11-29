@@ -13,8 +13,8 @@ This project is currently private and is being developed by:
 * [Katariina F](https://github.com/KataF)
 
 ## Learn about this project
-| Getting Started            | Structure               | Roadmap                  |
-|-----------------------------:|-----------------------:|-------------------------------:|
-| [Prerequisites](https://github.com/Kasvu/Kasvu/wiki/Prerequisities) | Backend   | [Kasvu Organization Projects page](https://github.com/orgs/Kasvu/projects/1) |
-| [Installation](https://github.com/Kasvu/Kasvu/wiki/Installation) | Frontend   |
-| [Run the app](https://github.com/Kasvu/Kasvu/wiki/Run-the-app)| SQL database   |
+| Getting Started            | Frontend               | Backend                  | Roadmap                  |  
+|-----------------------------:|-----------------------:|-------------------------------:|-------------------------------:|  
+| [Prerequisites](https://github.com/Kasvu/Kasvu/wiki/Prerequisities) | Structure   | [API calls](https://github.com/Kasvu/Kasvu/wiki/Backend:-API-calls)   | [Kasvu Organization Projects page](https://github.com/orgs/Kasvu/projects/1) | 
+| [Installation](https://github.com/Kasvu/Kasvu/wiki/Installation) |  Configuration   |  Configuration  |
+| [Run the app](https://github.com/Kasvu/Kasvu/wiki/Run-the-app)|   | SQL structure   |
