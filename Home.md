@@ -10,5 +10,5 @@ This project is currently private and is being developed by:
 | Getting Started            | Structure               | Roadmap                  |
 |-----------------------------:|-----------------------:|-------------------------------:|
 | Prerequisites | Backend   | [Kasvu Organization Projects page](https://github.com/orgs/Kasvu/projects/1) |
-| Installation | Frontend   |
-| Run the app| SQL database   |
+| [Installation](https://github.com/Kasvu/Kasvu/wiki/Installation) | Frontend   |
+| [Run the app](https://github.com/Kasvu/Kasvu/wiki/Run-the-app)| SQL database   |
