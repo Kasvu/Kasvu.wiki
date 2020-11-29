@@ -9,6 +9,6 @@ This project is currently private and is being developed by:
 ## Learn about this project
 | Getting Started            | Structure               | Roadmap                  |
 |-----------------------------:|-----------------------:|-------------------------------:|
-| Prerequisites | Backend   | [Kasvu Organization Projects page](https://github.com/orgs/Kasvu/projects/1) |
+| [Prerequisites](https://github.com/Kasvu/Kasvu/wiki/Prerequisities) | Backend   | [Kasvu Organization Projects page](https://github.com/orgs/Kasvu/projects/1) |
 | [Installation](https://github.com/Kasvu/Kasvu/wiki/Installation) | Frontend   |
 | [Run the app](https://github.com/Kasvu/Kasvu/wiki/Run-the-app)| SQL database   |
