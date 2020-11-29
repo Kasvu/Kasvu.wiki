@@ -11,7 +11,8 @@ To get started with project you are going to need following libraries/apps.
 ``phpmyadmin`` or ``mysql workbench``.   
 
 Any modern browser, for example:  
-``Chromium based web browser (Chrome, Edge Chromium) or Mozilla Firefox / Developers edition.`` 
+``Chromium based web browser (Chrome, Edge Chromium)``.   
+``Mozilla Firefox / Developers edition``.  
 
 ## Frontend dependencies  
 At the time of writing we had following dependencies for ``Frontend``, they will be installed when you run ``npm install``.  
