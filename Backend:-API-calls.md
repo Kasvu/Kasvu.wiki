@@ -11,6 +11,17 @@ Tuhoaa käyttäjä kohtaisen keksin.
 ``GET /api/user/auth`` 
 tarkistaa että löytyykö käyttäjälle keksiä vai ei. 
 
+``POST /api/user/sendLink {email, role(optional, default student}``
+lähettää rekisteröintikoodin annettuun sähköpostiosoitteseen
+
+``GET /api/user/validateLink/:code`` 
+Tarkistaa että rekisteröintikoodi on oikea, palauttaa json-muodossa rekisteröitävän käyttäjän mailiosoitteen ja roolin
+{email, role}
+
+``POST /api/user/register`` {email, firstName, lastName, password, role}``
+rekisteröi käyttäjän
+
+
 ``GET /api/common/modules``  
 hae lista tutkintoon kuuluvista moduuleista  
 
