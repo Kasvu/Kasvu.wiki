@@ -11,7 +11,7 @@ Tuhoaa käyttäjä kohtaisen keksin.
 ``GET /api/user/auth`` 
 tarkistaa että löytyykö käyttäjälle keksiä vai ei. 
 
-``POST /api/user/sendLink {email, role(optional, default student}``
+``POST /api/user/sendLink {email, role(optional, default student)}``
 lähettää rekisteröintikoodin annettuun sähköpostiosoitteseen
 
 ``GET /api/user/validateLink/:code`` 
