@@ -7,6 +7,7 @@ Below are separated instructions for Backend and Frontend.
 Open up `packages.json`file and then check the line 4 where reads "proxy", add there your backend ip address + port. Why this? So frontend can mimic that it runs "backend" stuff locally from same address as the frontend is.
 
 Run following command to install all dependencies to be needed for this project in root directory of frontend project: `npm install`.   
+  
 To **start** the `Create-react-app` stack in **development mode**, you have to run: `npm start`.  
 To **build** the `Create-react-app` stack ready for **production**, you should run following command: `npm build`. ([Read more about deployment](https://facebook.github.io/create-react-app/docs/deployment))
 
