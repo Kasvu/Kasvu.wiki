@@ -39,14 +39,27 @@ palauttaa listan sisäänkirjautuneen opettajan oppilaista.
 ``POST /api/teacher/addTheory``  
 lisää teoria / ongelmanratkaisutehtävän.  
 
-``GET /api/teacher/getAssignmentsForStudentAndCriteria``  
-hae tietyn oppilaan kriteerikohtaiset tehtävät, sekä teoria että ongelmanratkaisu.  
-
-``GET /api/teacher/deleteTheory``  
+``GET /api/teacher/getTheoryAssignmentsForStudentAndCriteria``  
+hae tietyn oppilaan kriteerikohtaiset teoriatehtävät
 
 
-``GET /api/teacher/deleteProblem``  
-poista teoria- tai ongelmanratkaisutehtävän.
+``GET /api/teacher/getProblemAssignmentsForStudentAndCriteria``  
+hae tietyn oppilaan kriteerikohtaiset ongelmatehtävät
+-- jos ongelmatehtävien antaja on joku muu kuin sisäänkirjautunut opettaja (esim. työpaikkaohjaaja, niin palautetaan myös tämän nimi, id ja rooli
+
+``GET /api/teacher/deleteTheory/:id``  
+
+
+``GET /api/teacher/deleteProblem/:id``  
+poista teoria- tai ongelmanratkaisutehtävä.
+
+
+``GET /api/teacher/restoreTheory/:id``  
+
+
+``GET /api/teacher/restoreProblem/:id``  
+palauta poistettu teoria- tai ongelmanratkaisutehtävä.
+
 
 
 ## student
