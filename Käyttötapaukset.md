@@ -32,3 +32,15 @@
 
 
 ## Opiskelija
+
+### Avaa kriteerikohtaisen tehtävälistauksen
+
+### Avaa teoria- tai ongelmanratkaisutehtävän
+
+### Palauttaa tehtävän (tiedosto, teksti tai linkki)
+
+### Palauttaa teoriatehtävän itsearvioinnin
+
+### Lukee tehtävän arvioijan arvion
+
+### Lukee työpaikkaohjaajan arvioinnin
