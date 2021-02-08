@@ -27,12 +27,14 @@ Tehtävä annetaan joko tiedostona tai tekstimuotoisena. Teksti voi olla myös l
 
 
 Tehtävä annetaan joko tiedostona tai tekstimuotoisena. Teksti voi olla myös linkki.
-### Kutsuu opiskelijan järjestelmään
-Näytetään lomake, johon syötetään opiskelijan sähköpostiosoite
+### Kutsuu opiskelijan (tai työpaikkaohjaajan) järjestelmään
+Näytetään lomake, johon syötetään kutsuttavan sähköpostiosoite
 
-`api: Post /api/teacher/sendLink`
+`api: Post /api/user/sendLink`
 
-`email: opiskelijan sähköpostiosoite`
+`email: kutsuttavan sähköpostiosoite`
+
+`role`: kutsuttavan rooli, joko `student` tai `instructor` (ei pakollinen, jos puuttuu niin `student`)
 
 Sovellus lähettää sähköpostina opiskelijalle linkin, jonka kautta hän pääsee rekisteröitymään järjestelmään.
 
@@ -50,6 +52,8 @@ Sovellus lähettää sähköpostina opiskelijalle linkin, jonka kautta hän pä�
 Kts. yllä.
 
 ### Hakee kriteeri- ja oppilaskohtaisesti tehtävien palautukset 
+
+
 
 ### Arvioi teoria- tai ongelmanratkaisutehtävän palautuksen
 
