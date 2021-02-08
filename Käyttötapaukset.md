@@ -53,7 +53,13 @@ Kts. yllä.
 
 ### Hakee kriteeri- ja oppilaskohtaisesti tehtävien palautukset 
 
+`api: Get /api/teacher/getProblemAssignmentsForStudentAndCriteria/?criteria=?&student=?`
 
+`student: opiskelijan id`
+
+`criteria: kriteerin id`
+
+Jos opiskelijan ongelmanratkaisutehtävät on määrännyt joku muu (eli työpaikkaohjaaja), niin vastaus sisältää tämän nimen, roolin, ja user_id:n.
 
 ### Arvioi teoria- tai ongelmanratkaisutehtävän palautuksen
 
