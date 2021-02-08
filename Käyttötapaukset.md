@@ -3,26 +3,46 @@
 ## Opettaja
 ### Lisää kriteerin alle teoriatehtävän
 `api: Post /api/teacher/addTheory`
+
 `kentät: criteria_id: kriteeri johon tehtävä kuuluu`
+
 `submission: tiedosto (ei pakollinen)`
+
 `text: tehtävä tekstimuodossa`
+
 
 Tehtävä annetaan joko tiedostona tai tekstimuotoisena. Teksti voi olla myös linkki.
 
 ### Lisää kriteerin alle ongelmanratkaisutehtävän
+
 `api: Post /api/teacher/addProblem`
+
 `Kentät: `
+
 `criteria_id: kriteeri johon tehtävä kuuluu`
+
 `submission: tiedosto (ei pakollinen)`
+
 `text: tehtävä tekstimuodossa`
+
 
 Tehtävä annetaan joko tiedostona tai tekstimuotoisena. Teksti voi olla myös linkki.
 ### Kutsuu opiskelijan järjestelmään
+Näytetään lomake, johon syötetään opiskelijan sähköpostiosoite
+
+`api: Post /api/teacher/sendLink`
+
+`email: opiskelijan sähköpostiosoite`
+
+Sovellus lähettää sähköpostina opiskelijalle linkin, jonka kautta hän pääsee rekisteröitymään järjestelmään.
 
 ### Määrää opiskelijalle moduulin (tutkinnon osan) teoriatehtävät
 `api: Post /api/teacher/addStudentToModule`
+
 `student_id: opiskelijan id`
+
 `module_id: moduulin id`
+
 `task_type: T niinkuin teoria tai P niinkuin Problem`
 
 
