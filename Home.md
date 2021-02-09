@@ -15,6 +15,6 @@ This project is currently private and is being developed by:
 ## Learn about this project
 | Getting Started            | Frontend               | Backend                  | Roadmap                  |  
 |-----------------------------:|-----------------------:|-------------------------------:|-------------------------------:|  
-| [Prerequisites](https://github.com/Kasvu/Kasvu/wiki/Prerequisities) | Structure   | [API calls](https://github.com/Kasvu/Kasvu/wiki/Backend:-API-calls)   | [Kasvu Organization Projects page](https://github.com/orgs/Kasvu/projects/1) | 
+| [Prerequisites](https://github.com/Kasvu/Kasvu/wiki/Prerequisities) | Structure   | [API calls](https://github.com/Kasvu/Kasvu/wiki/Backend:-API-calls)   | [Kasvu Project Milestones](https://github.com/orgs/Kasvu/projects/1) | 
 | [Installation](https://github.com/Kasvu/Kasvu/wiki/Installation) |  Configuration   |  Configuration  |
 | [Run the app](https://github.com/Kasvu/Kasvu/wiki/Run-the-app)|   | SQL structure   |
