@@ -2,63 +2,44 @@
 
 ## Opettaja
 ### Lisää kriteerin alle teoriatehtävän
-`api: Post /api/teacher/addTheory`
-
-`kentät: criteria_id: kriteeri johon tehtävä kuuluu`
-
-`submission: tiedosto (ei pakollinen)`
-
-`text: tehtävä tekstimuodossa`
-
-
+`api: Post /api/teacher/addTheory`  
+`kentät: criteria_id: kriteeri johon tehtävä kuuluu`  
+`submission: tiedosto (ei pakollinen)`  
+`text: tehtävä tekstimuodossa`  
 Tehtävä annetaan joko tiedostona tai tekstimuotoisena. Teksti voi olla myös linkki.
 
 ### Lisää kriteerin alle ongelmanratkaisutehtävän
 
-`api: Post /api/teacher/addProblem`
-
-`Kentät: `
-
-`criteria_id: kriteeri johon tehtävä kuuluu`
-
-`submission: tiedosto (ei pakollinen)`
-
-`text: tehtävä tekstimuodossa`
-
-
+`api: Post /api/teacher/addProblem`  
+`Kentät: `  
+`criteria_id: kriteeri johon tehtävä kuuluu`   
+`submission: tiedosto (ei pakollinen)`  
+`text: tehtävä tekstimuodossa`  
 Tehtävä annetaan joko tiedostona tai tekstimuotoisena. Teksti voi olla myös linkki.
+
 ### Kutsuu opiskelijan (tai työpaikkaohjaajan) järjestelmään
 Näytetään lomake, johon syötetään kutsuttavan sähköpostiosoite
 
-`api: Post /api/user/sendLink`
-
-`email: kutsuttavan sähköpostiosoite`
-
+`api: Post /api/user/sendLink`  
+`email: kutsuttavan sähköpostiosoite`  
 `role`: kutsuttavan rooli, joko `student` tai `instructor` (ei pakollinen, jos puuttuu niin `student`)
 
 Sovellus lähettää sähköpostina opiskelijalle linkin, jonka kautta hän pääsee rekisteröitymään järjestelmään.
 
 ### Määrää opiskelijalle moduulin (tutkinnon osan) teoriatehtävät
-`api: Post /api/teacher/addStudentToModule`
-
-`student_id: opiskelijan id`
-
-`module_id: moduulin id`
-
-`task_type: T niinkuin teoria tai P niinkuin Problem`
-
+`api: Post /api/teacher/addStudentToModule`  
+`student_id: opiskelijan id`  
+`module_id: moduulin id`  
+`task_type: T niinkuin teoria tai P niinkuin Problem`  
 
 ### Määrää opiskelijalle moduulin (tutkinnon osan) ongelmanratkaisutehtävät
 Kts. yllä.
 
 ### Hakee kriteeri- ja oppilaskohtaisesti tehtävien palautukset 
 
-`api: Get /api/teacher/getProblemAssignmentsForStudentAndCriteria/?criteria=?&student=?`
-
-`student: opiskelijan id`
-
-`criteria: kriteerin id`
-
+`api: Get /api/teacher/getProblemAssignmentsForStudentAndCriteria/?criteria=?&student=?`  
+`student: opiskelijan id`  
+`criteria: kriteerin id`  
 Jos opiskelijan ongelmanratkaisutehtävät on määrännyt joku muu (eli työpaikkaohjaaja), niin vastaus sisältää tämän nimen, roolin, ja user_id:n.
 
 ### Arvioi teoria- tai ongelmanratkaisutehtävän palautuksen
