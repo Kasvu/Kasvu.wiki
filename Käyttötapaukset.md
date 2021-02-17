@@ -43,14 +43,20 @@ Kts. yllä.
 Jos opiskelijan ongelmanratkaisutehtävät on määrännyt joku muu (eli työpaikkaohjaaja), niin vastaus sisältää tämän nimen, roolin, ja user_id:n.
 
 ### Arvioi teoria- tai ongelmanratkaisutehtävän palautuksen
-`api/teacher/addEvaluationForProblem/:id`  
-`api/teacher/addEvaluationForTheory/:id`  
+`POST api/teacher/addEvaluationForProblem/:id`  
+`POST api/teacher/addEvaluationForTheory/:id`  
 
 
 
 ## Työpaikkaohjaaja
 
 ### Rekisteröityy järjestelmään opiskelijalta tai opettajalta saadulla linkillä
+`api: POST api/user/register/:code`  
+`password: salasana`  
+`firstName: etunimi`  
+`lastName: sukunimi`  
+`role: rooli`  
+Käyttäjä klikkaa sähköpostiin tullutta linkkiä, jonka lopussa on rekisteröitymiskoodi. Koodi sisältää käyttäjän roolin ja sähköpostiosoitteen. Käyttäjälle näytetään lomake, johon syötetään etunimi, sukunimi, salasana sekä salasanan varmistus. Kun kaikki kentät on täytetty ja salasanat täsmäävät, käyttäjä voi painaa `lähetä`-painiketta ja rekisteröityä järjestelmään.
 
 ### Lisää opiskelijalle arvioinnin toiminnasta työpaikalla
 
@@ -58,11 +64,19 @@ Jos opiskelijan ongelmanratkaisutehtävät on määrännyt joku muu (eli työpai
 `criteria_id: kriteeri`  
 `student_id: opiskelija`  
 `evaluation_text: arviointi`  
-Työpaikalla tapahtuvaa jatkuvaa arviointia.  
+Työpaikalla tapahtuvaa jatkuvaa arviointia.
 
 
 
 ### Lisää kriteerin alle ongelmanratkaisutehtävän
+
+`api: Post /api/teacher/addProblem`  
+`Kentät: `  
+`criteria_id: kriteeri johon tehtävä kuuluu`   
+`submission: tiedosto (ei pakollinen)`  
+`text: tehtävä tekstimuodossa`  
+Tehtävä annetaan joko tiedostona tai tekstimuotoisena. Teksti voi olla myös linkki.
+
 
 ### Määrää opiskelijalle moduulin (tutkinnon osan) ongelmanratkaisutehtävät
 
