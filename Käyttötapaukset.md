@@ -73,10 +73,10 @@ Jos opiskelijan ongelmanratkaisutehtävät on määrännyt joku muu (eli työpai
 
 ### Lisää opiskelijalle arvioinnin toiminnasta työpaikalla
 
-`post: api/instructor/evaluateStudent/  
-criteria_id: kriteeri  
-student_id: opiskelija  
-evaluation_text: arviointi`  
+`post: api/instructor/evaluateStudent/`  
+`criteria_id: kriteeri`  
+`student_id: opiskelija`  
+`evaluation_text: arviointi`  
 Työpaikalla tapahtuvaa jatkuvaa arviointia.  
 
 
