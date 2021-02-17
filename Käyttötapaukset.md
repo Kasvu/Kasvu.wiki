@@ -89,11 +89,21 @@ Tehtävä annetaan joko tiedostona tai tekstimuotoisena. Teksti voi olla myös l
 ## Opiskelija
 
 ### Avaa kriteerikohtaisen tehtävälistauksen
+`GET api/teacher/getAssignmentsForCriteria/:id`  
+`id: kriteeri`
+Opiskelijalle näytetään hänelle määrätyt arvostelukriteerikohtaiset tehtävät sekä mahdollisesti hänen tekemänsä palautukset sekä opettajan antamat arvostelut.
 
 ### Avaa teoria- tai ongelmanratkaisutehtävän
 
 ### Palauttaa tehtävän (tiedosto, teksti tai linkki)
+`POST api/student/submitTheory/:id`  
+`POST api/student/submitProblem/:id`  
+`id: tehtävä`  
+`text: palautuksen teksti`
+`submission: tiedosto (pdf, excel, doc, powerpoint)`  
+Tehtävän id on pakollinen. Teksti tai tiedosto (jompikumpi tai molemmat) on pakollinen. 
 
+ 
 ### Palauttaa teoriatehtävän itsearvioinnin
 
 ### Lukee tehtävän arvioijan arvion
