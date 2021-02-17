@@ -62,12 +62,24 @@ Kts. yllä.
 Jos opiskelijan ongelmanratkaisutehtävät on määrännyt joku muu (eli työpaikkaohjaaja), niin vastaus sisältää tämän nimen, roolin, ja user_id:n.
 
 ### Arvioi teoria- tai ongelmanratkaisutehtävän palautuksen
+`api/teacher/addEvaluationForProblem/:id`  
+`api/teacher/addEvaluationForTheory/:id`  
+
+
 
 ## Työpaikkaohjaaja
 
 ### Rekisteröityy järjestelmään opiskelijalta tai opettajalta saadulla linkillä
 
 ### Lisää opiskelijalle arvioinnin toiminnasta työpaikalla
+
+`post: api/instructor/evaluateStudent/  
+criteria_id: kriteeri  
+student_id: opiskelija  
+evaluation_text: arviointi`  
+Työpaikalla tapahtuvaa jatkuvaa arviointia.  
+
+
 
 ### Lisää kriteerin alle ongelmanratkaisutehtävän
 
@@ -77,7 +89,7 @@ Jos opiskelijan ongelmanratkaisutehtävät on määrännyt joku muu (eli työpai
 
 ### Arvioi ongelmanratkaisutehtävän palautuksen
 
-
+`api/teacher/addEvaluationForProblem/:id`
 
 ## Opiskelija
 
